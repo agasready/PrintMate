@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PrintMate</string>
+    <string name="title_select_printer">Select Printer</string>
+    <string name="title_print_preview">Print Preview</string>
+    <string name="title_web_print">Web Page Print</string>
+    <string name="title_text_print">Text &amp; Receipt</string>
+    <string name="no_printer_selected">No Printer Selected</string>
+    <string name="tap_to_select_printer">Tap to connect via Wi-Fi, USB OTG, or Bluetooth</string>
+    <string name="select_printer">Select</string>
+    <string name="change_printer">Change</string>
+    <string name="tab_wifi">Wi-Fi</string>
+    <string name="tab_usb">USB OTG</string>
+    <string name="tab_bluetooth">Bluetooth</string>
+    <string name="print_now">Print Now</string>
+    <string name="scanning">Scanning...</string>
+    <string name="scan_again">Scan</string>
+    <string name="add_manual">Add IP Manually</string>
+</resources>
